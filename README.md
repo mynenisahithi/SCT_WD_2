@@ -67,7 +67,9 @@ git clone https://github.com/your-username/stopwatch-timer.git
 ```bash
 stopwatch-timer/
 │
-├── index.html
+├── stopwatch.html
+|__ style2.css
+|__ script2.js
 └── README.md
 ```
 
